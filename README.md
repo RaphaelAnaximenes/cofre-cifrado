@@ -2,6 +2,8 @@
 
 Guarda os dados de uma conta em um pacote cifrado, enviando enquanto lê, e registra tudo em uma auditoria que denuncia alterações.
 
+**[Tente alterar a auditoria no navegador](https://raphaelanaximenes.github.io/#cofre)**
+
 É um exemplo de estudo, com dados fictícios. Não há credencial, conta real nem integração com serviço externo.
 
 ## O problema
