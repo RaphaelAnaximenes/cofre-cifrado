@@ -1,0 +1,14 @@
+{
+  "name": "cofre-cifrado",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backup cifrado em fluxo, com auditoria encadeada por hash. Exemplo de arquitetura de portas e adaptadores.",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "demo": "node src/cli.ts",
+    "test": "node --test \"testes/*.test.ts\"",
+    "tipos": "tsc"
+  },
+  "devDependencies": { "@types/node": "^24.0.0", "typescript": "^5.9.0" }
+}
